@@ -1,0 +1,99 @@
+id: "domain-expert"
+title: "Domain Expert & V&V Engineer (Product Development) – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Advanced"
+roles_covered: ["Domain Expert","V&V Engineer"]
+
+typical_job_designations:
+  - "Product V&V Engineer"
+  - "Application Domain Specialist"
+  - "Functional Validation Engineer"
+  - "Product Requirement Analyst"
+  - "System Behavior Analyst"
+
+career_growth_path:
+  - level: 1
+    future_role: "Junior Domain Analyst"
+    required_expertise:
+      - "Signal processing"
+      - "Simulation basics"
+      - "Test-plan awareness"
+  - level: 2
+    future_role: "Functional Validation Lead"
+    required_expertise:
+      - "Interdisciplinary testing"
+      - "System-level V&V design"
+  - level: 3
+    future_role: "Domain Architect"
+    required_expertise:
+      - "Requirement capture"
+      - "Modeling"
+      - "Standards knowledge"
+  - level: 4
+    future_role: "Subject Matter Expert (SME)"
+    required_expertise:
+      - "Industry specialization"
+      - "Customer engagement"
+  - level: 5
+    future_role: "Technical Marketing or Strategy Lead"
+    required_expertise:
+      - "Market-requirement understanding"
+      - "Strategic positioning with domain insights"
+
+core_skills_mapped:
+  - responsibility: "Interpret customer requirements"
+    core_skills:
+      - "Functional analysis"
+      - "Use-case modeling"
+  - responsibility: "Define testable specifications"
+    core_skills:
+      - "Requirement breakdown"
+      - "Measurable-parameter identification"
+  - responsibility: "Design V&V strategies"
+    core_skills:
+      - "Test matrix preparation"
+      - "Requirement traceability"
+  - responsibility: "Collaborate across teams"
+    core_skills:
+      - "System thinking"
+      - "Interface awareness"
+  - responsibility: "Analyze performance against expectations"
+    core_skills:
+      - "Statistical comparison"
+      - "Deviation logging"
+  - responsibility: "Use modeling and simulation tools for functional evaluation"
+    core_skills:
+      - "MATLAB or Python modeling"
+      - "Control and DSP awareness"
+  - responsibility: "Understand signal and system behavior in context"
+    core_skills:
+      - "Signal processing"
+      - "Frequency-domain understanding"
+  - responsibility: "Validate control systems or dynamic behavior"
+    core_skills:
+      - "Control-loop tuning"
+      - "Transient and steady-state analysis"
+  - responsibility: "Work with test teams to define pass/fail criteria"
+    core_skills:
+      - "Threshold setting"
+      - "Tolerance definition"
+  - responsibility: "Interpret logs and test reports from system"
+    core_skills:
+      - "Debug mindset"
+      - "Quantitative and qualitative interpretation"
+  - responsibility: "Contribute to risk mitigation through domain knowledge"
+    core_skills:
+      - "Risk anticipation"
+      - "FMEA basics"
+  - responsibility: "Document use-case-centric test procedures"
+    core_skills:
+      - "Structured documentation"
+      - "Standards-based formats"
+
+metadata:
+  tags: ["Domain Expert","V&V","Functional Validation","Simulation","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"

@@ -1,0 +1,106 @@
+id: "product-manager"
+title: "Techno-Managerial Product Manager – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Intermediate"
+roles_covered: ["Product Manager"]
+
+career_growth_path:
+  - level: 1
+    future_role: "Project Manager"
+    required_expertise:
+      - "Schedule tracking"
+      - "Team follow-ups"
+      - "Minutes of meetings"
+  - level: 2
+    future_role: "Product Manager"
+    required_expertise:
+      - "Requirement analysis"
+      - "Backlog prioritization"
+      - "Client communication"
+  - level: 3
+    future_role: "Senior Product Manager"
+    required_expertise:
+      - "Technical documentation"
+      - "Quality gatekeeping"
+      - "Customer feedback integration"
+  - level: 4
+    future_role: "Program Manager"
+    required_expertise:
+      - "Portfolio planning"
+      - "Budget handling"
+      - "Multi-product coordination"
+  - level: 5
+    future_role: "Product Strategy Head"
+    required_expertise:
+      - "Business KPIs"
+      - "Roadmap ownership"
+      - "Stakeholder management"
+
+core_skills_mapped:
+  - responsibility: "Gather and analyze customer and market requirements"
+    core_skills:
+      - "Requirement analysis"
+      - "Stakeholder interviews"
+  - responsibility: "Prepare high-level product roadmap"
+    core_skills:
+      - "Strategic planning"
+      - "Roadmap tools (Aha!, Jira)"
+  - responsibility: "Define MVP and feature prioritization"
+    core_skills:
+      - "Agile product thinking"
+      - "MoSCoW prioritization"
+  - responsibility: "Coordinate with technical and design teams"
+    core_skills:
+      - "Cross-functional communication"
+      - "Scrum/Agile basics"
+  - responsibility: "Manage product development timelines"
+    core_skills:
+      - "Project planning"
+      - "Gantt charts"
+      - "Milestone management"
+  - responsibility: "Track team deliverables and blockers"
+    core_skills:
+      - "Daily standups"
+      - "Reviews"
+      - "Issue-tracking tools"
+  - responsibility: "Conduct user acceptance testing (UAT)"
+    core_skills:
+      - "UAT planning"
+      - "Test-case preparation"
+  - responsibility: "Maintain product documentation and update release notes"
+    core_skills:
+      - "Structured documentation"
+      - "Release-management templates"
+  - responsibility: "Communicate with customers and gather feedback"
+    core_skills:
+      - "Client communication"
+      - "Interview & survey design"
+  - responsibility: "Align product features with compliance/regulatory needs"
+    core_skills:
+      - "Compliance awareness (ISO, GDPR)"
+      - "Traceability matrix"
+  - responsibility: "Support go-to-market (GTM) strategy"
+    core_skills:
+      - "GTM planning"
+      - "Sales enablement"
+      - "Market readiness checklist"
+  - responsibility: "Monitor post-launch success metrics"
+    core_skills:
+      - "KPI tracking"
+      - "Analytics tools (Google Analytics, Mixpanel)"
+  - responsibility: "Escalate issues and propose mid-course corrections"
+    core_skills:
+      - "Risk assessment"
+      - "Contingency planning"
+  - responsibility: "Collaborate with QA and support teams for bug tracking"
+    core_skills:
+      - "Bug-reporting tools (Bugzilla, Jira)"
+      - "Regression-testing coordination"
+
+metadata:
+  tags: ["Product Management","Program Management","GTM","Analytics","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"

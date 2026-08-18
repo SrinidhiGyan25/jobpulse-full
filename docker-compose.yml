@@ -1,0 +1,39 @@
+services:
+  fetcher:
+    build:
+      context: ./job-fetcher
+      dockerfile: Dockerfile
+    container_name: gyan_fetcher
+    network_mode: "host"
+    volumes:
+      - ./data:/data
+      - ./job-fetcher/secrets:/secrets:ro
+    environment:
+      - OUT_DIR=/data
+    restart: "no"
+
+  jobpulse_scraper:
+    build:
+      context: ./job-pulse-keerthi
+      dockerfile: Dockerfile
+    container_name: gyan_jobpulse_scraper
+    network_mode: "host"
+    volumes:
+      - ./data:/app/outputs
+    restart: "no"
+    command: ["python", "run_all.py", "--run-all"]
+
+  processor:
+    build:
+      context: ./processor
+      dockerfile: Dockerfile
+    container_name: gyan_processor
+    network_mode: "host"
+    volumes:
+      - ./data:/data
+      - ./processor:/app
+    environment:
+      - IN_DIR=/data
+      - HF_TOKEN=${HF_TOKEN}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    restart: "no"

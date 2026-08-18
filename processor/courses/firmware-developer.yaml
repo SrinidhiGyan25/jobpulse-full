@@ -1,0 +1,102 @@
+id: "firmware-developer"
+title: "Firmware / Software Developer (Embedded & Application Level) – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Intermediate"
+roles_covered: ["Firmware Developer"]
+
+career_growth_path:
+  - level: 1
+    future_role: "Junior Software Developer"
+    required_expertise:
+      - "Requirement analysis"
+      - "Coding with hardware understanding"
+  - level: 2
+    future_role: "Firmware/Application Architect"
+    required_expertise:
+      - "System-level design"
+      - "Interface abstraction"
+      - "Documentation skills"
+  - level: 3
+    future_role: "Technical Project Lead"
+    required_expertise:
+      - "Project handling"
+      - "Module partitioning"
+      - "Cross-functional collaboration"
+  - level: 4
+    future_role: "Systems Integration Engineer"
+    required_expertise:
+      - "Hardware–software coordination"
+      - "Interface testing"
+  - level: 5
+    future_role: "Embedded Systems Manager"
+    required_expertise:
+      - "Technical leadership"
+      - "Planning"
+      - "Architecture review"
+
+core_skills_mapped:
+  - responsibility: "Study product/system requirements"
+    core_skills:
+      - "Requirement analysis"
+      - "Functional flow understanding"
+  - responsibility: "Convert requirements to high-level software blocks"
+    core_skills:
+      - "Software architecture basics"
+  - responsibility: "Design and develop embedded application using while(1) loop"
+    core_skills:
+      - "Event-driven firmware development"
+      - "Loop control patterns"
+  - responsibility: "Choose between interrupt or polling approach"
+    core_skills:
+      - "Real-time signal handling"
+      - "Latency considerations"
+  - responsibility: "Develop microcontroller I/O handling code"
+    core_skills:
+      - "GPIO"
+      - "UART/SPI/I2C"
+      - "PWM interface coding"
+  - responsibility: "Handle analog interfaces (ADC)"
+    core_skills:
+      - "ADC software mapping"
+      - "Full-scale vs. resolution understanding"
+  - responsibility: "Handle DAC interfaces"
+    core_skills:
+      - "DAC code mapping"
+      - "Digital-to-analog calibration"
+  - responsibility: "Understand and implement industrial protocols"
+    core_skills:
+      - "CAN/LIN/MODBUS/RS485/USB/BLE/Zigbee basics"
+  - responsibility: "Study protocol variations industry-wise"
+    core_skills:
+      - "Domain-specific protocol mapping (Automotive/Defense/Biomedical/IoT)"
+  - responsibility: "Document code and interaction as sequence diagrams"
+    core_skills:
+      - "Software interaction diagrams"
+  - responsibility: "Generate software documentation templates"
+    core_skills:
+      - "Industry-specific software documentation standards"
+  - responsibility: "Perform interface testing using tools (UART, Ethernet, etc.)"
+    core_skills:
+      - "TeraTerm/HyperTerminal"
+      - "Wireshark"
+      - "Serial console debugging tools"
+  - responsibility: "Use hardware instruments for software-level debugging"
+    core_skills:
+      - "DMM"
+      - "Oscilloscope"
+      - "Logic analyzer"
+  - responsibility: "Develop/test PC-side applications in Windows/Linux"
+    core_skills:
+      - "Interface scripts"
+      - "OS-level debugging tools"
+  - responsibility: "Maintain configuration control and backups"
+    core_skills:
+      - "Version control (Git/SVN) basics"
+
+metadata:
+  tags: ["Embedded Firmware","Protocols","RTOS-ready","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"

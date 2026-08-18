@@ -1,0 +1,111 @@
+id: "procurement-specialist"
+title: "Procurement Specialist for Electronic Product Development – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Intermediate"
+roles_covered: ["Procurement Specialist"]
+
+typical_job_designations:
+  - "Procurement Engineer"
+  - "Sourcing Specialist"
+  - "Strategic Buyer – Electronics"
+  - "Component Procurement Executive"
+  - "Supply Chain Analyst – Electronics"
+
+career_growth_path:
+  - level: 1
+    future_role: "Procurement Analyst"
+    required_expertise:
+      - "BOM reading"
+      - "Vendor quote analysis"
+      - "Basic ERP operations"
+  - level: 2
+    future_role: "Strategic Sourcing Executive"
+    required_expertise:
+      - "Negotiation"
+      - "Supply-risk analysis"
+      - "Vendor development"
+  - level: 3
+    future_role: "Procurement Manager"
+    required_expertise:
+      - "Multi-vendor control"
+      - "Cost-saving strategies"
+      - "Team management"
+  - level: 4
+    future_role: "Supply Chain Manager"
+    required_expertise:
+      - "Cross-functional coordination"
+      - "Forecasting"
+      - "Import-export laws"
+  - level: 5
+    future_role: "Procurement Head / VP Supply"
+    required_expertise:
+      - "Strategic procurement policies"
+      - "Global sourcing"
+      - "Leadership"
+
+core_skills_mapped:
+  - responsibility: "Understand product BoMs and identify components"
+    core_skills:
+      - "BOM analysis"
+      - "Component categories"
+      - "Part-number decoding"
+  - responsibility: "Identify suitable suppliers and get quotations"
+    core_skills:
+      - "Supplier identification"
+      - "RFQ generation"
+      - "Use of sourcing portals"
+  - responsibility: "Compare specifications across vendors"
+    core_skills:
+      - "Component datasheet reading"
+      - "Technical compliance comparison"
+  - responsibility: "Evaluate cost, lead time, MOQ, and lifecycle"
+    core_skills:
+      - "Total-cost-of-ownership (TCO) analysis"
+      - "Lifecycle risk assessment (NRND/EOL)"
+  - responsibility: "Place purchase orders and track deliveries"
+    core_skills:
+      - "ERP system usage"
+      - "PO generation and delivery follow-up"
+  - responsibility: "Maintain supplier database and rate performance"
+    core_skills:
+      - "Vendor-rating systems"
+      - "Audit support and performance dashboards"
+  - responsibility: "Handle import-export documentation and compliance"
+    core_skills:
+      - "INCOTERMS and customs documentation"
+      - "Import duties and DGFT norms"
+  - responsibility: "Coordinate with engineering for alternate parts"
+    core_skills:
+      - "ECO process understanding"
+      - "Part-change approval workflow"
+  - responsibility: "Ensure quality and compliance certificates"
+    core_skills:
+      - "RoHS, REACH, CE documentation"
+      - "Test-certificate verification"
+  - responsibility: "Negotiate pricing and terms with vendors"
+    core_skills:
+      - "Negotiation techniques"
+      - "Price-trend tracking"
+      - "Value-engineering principles"
+  - responsibility: "Manage inventory levels for project schedules"
+    core_skills:
+      - "JIT procurement"
+      - "Safety-stock strategies"
+      - "MRP integration"
+  - responsibility: "Support internal teams during pre-procurement stage"
+    core_skills:
+      - "Product-concept understanding"
+      - "Sampling and prototype logistics"
+  - responsibility: "Handle urgent procurement or crisis resolution"
+    core_skills:
+      - "Rapid sourcing"
+      - "Alternate-vendor development"
+      - "Crisis-communication agility"
+
+metadata:
+  tags: ["Procurement","Supply Chain","Sourcing","Electronics","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"

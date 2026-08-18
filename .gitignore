@@ -1,0 +1,123 @@
+# ============================================================
+# SECRETS / ENVIRONMENT VARIABLES
+# ============================================================
+.env
+.env.*
+!.env.example
+
+**/.env
+**/.env.*
+!**/.env.example
+
+cron_env.txt
+
+# Credentials / authentication tokens
+secrets/
+**/credentials.json
+**/token.json
+**/*credentials*.json
+**/*secret*.json
+
+# Private keys / certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+
+# ============================================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ============================================================
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+gni_env/
+jobspy-fetcher/jobspy-test/
+
+# ============================================================
+# PYTHON GENERATED FILES
+# ============================================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ============================================================
+# GENERATED / RUNTIME DATA
+# ============================================================
+data/
+output_jobs/
+logs/
+
+*.log
+pipeline.log
+email_scraping.log
+data_dump.txt
+
+.pipeline.lock
+*.lock
+
+# ============================================================
+# EXCEL / GENERATED DATASETS
+# ============================================================
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+~$*
+.~lock.*
+
+# Generated audit outputs
+*_audit.csv
+
+# ============================================================
+# BUILD / PACKAGE OUTPUT
+# ============================================================
+dist/
+build/
+*.egg-info/
+*.whl
+*.tar.gz
+
+# ============================================================
+# BACKUPS / TEMP FILES
+# ============================================================
+*.bak
+*.save
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ============================================================
+# IDE / OS
+# ============================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# EXCLUDED FETCHER / SCRAPER PROJECTS
+# May contain credentials or environment-specific configuration
+# ============================================================
+job-fetcher/
+jobspy-fetcher/
+job-pulse-keerthi/
+scrapers/
+
+# Processor runtime/generated caches
+processor/cache_job_role/
+
+# Backup variants
+*.bak*
+*_bak.*
+*_backup.*

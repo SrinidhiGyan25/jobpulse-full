@@ -1,0 +1,17 @@
+pandas
+openpyxl
+requests
+sqlalchemy
+beautifulsoup4
+lxml
+psycopg2-binary
+# add any more libs your processor scripts require
+joblib                # for saving and loading trained logistic regression models
+scikit-learn          # provides LogisticRegression and related utilities
+sentence-transformers # for text embeddings (uses transformers + torch under the hood)
+torch                 # required backend for sentence-transformers
+transformers          # tokenizer & model configs used by sentence-transformers
+tqdm                  # progress bar support used by SentenceTransformer.encode
+regex                 # improves pattern matching speed (used by transformers)
+openai
+tenacity

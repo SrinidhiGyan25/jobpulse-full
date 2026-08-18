@@ -1,0 +1,110 @@
+id: "integration-engineer"
+title: "Electronic Product Integration – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Intermediate"
+roles_covered: ["Integration Engineer"]
+
+career_growth_path:
+  - level: 1
+    future_role: "Junior Integration Engineer"
+    required_expertise:
+      - "Basic electronics understanding"
+      - "Cable routing and harness assembly"
+      - "Functional testing of subsystems"
+  - level: 2
+    future_role: "System Integration Lead"
+    required_expertise:
+      - "Multi-module integration experience"
+      - "Coordination of technicians and test engineers"
+  - level: 3
+    future_role: "Product Integration Manager"
+    required_expertise:
+      - "Project management"
+      - "Vendor interaction"
+      - "Compliance oversight"
+  - level: 4
+    future_role: "Systems Validation Architect"
+    required_expertise:
+      - "Deep system testing"
+      - "EMI/EMC knowledge"
+      - "Documentation expertise"
+  - level: 5
+    future_role: "Engineering Program Manager"
+    required_expertise:
+      - "Cross-functional leadership"
+      - "Scheduling and program tracking"
+      - "System-level accountability"
+
+core_skills_mapped:
+  - responsibility: "Understand electrical signals and power lines"
+    core_skills:
+      - "Voltage and current fundamentals"
+      - "Analog vs digital signal flow"
+  - responsibility: "Interpret wiring diagrams, cable schedules, and BOMs"
+    core_skills:
+      - "Technical drawing reading"
+      - "Connector and terminal identification"
+  - responsibility: "Route cables and harnesses appropriately"
+    core_skills:
+      - "Cable types and shielding"
+      - "Current rating and derating principles"
+  - responsibility: "Integrate subsystems physically and electrically"
+    core_skills:
+      - "Electro-mechanical assembly"
+      - "Interface matching and verification"
+  - responsibility: "Ensure signal integrity and grounding (theory)"
+    core_skills:
+      - "Ground loops and shielding control"
+      - "EMI/EMC basics"
+  - responsibility: "Ensure signal integrity and grounding (measurement)"
+    core_skills:
+      - "Use of DMM"
+      - "Oscilloscope and signal generator operation"
+  - responsibility: "Debug non-functional setups systematically"
+    core_skills:
+      - "Fault tracing methods"
+      - "Measurement and isolation techniques"
+  - responsibility: "Document integration steps and generate test reports"
+    core_skills:
+      - "Structured documentation"
+      - "Schematic/wiring diagram creation"
+  - responsibility: "Ensure compliance with safety and EMI/EMC standards"
+    core_skills:
+      - "CE, FCC, RoHS awareness"
+      - "ESD handling and workbench setup"
+  - responsibility: "Collaborate with design, software, and QA teams"
+    core_skills:
+      - "Cross-disciplinary communication"
+      - "Interface understanding"
+  - responsibility: "Integrate and test RF and antenna modules"
+    core_skills:
+      - "RF connector handling and coax routing"
+      - "VSWR basics and antenna orientation"
+  - responsibility: "Firmware porting and testing for microcontrollers"
+    core_skills:
+      - "UART/SPI/I2C setup"
+      - "Bootloader flashing and serial debug tools"
+  - responsibility: "Firmware porting and testing for FPGAs"
+    core_skills:
+      - "JTAG programming and bitstream loading"
+      - "Clock/reset and interface validation"
+  - responsibility: "Calibration of product"
+    core_skills:
+      - "Sensor/output parameter adjustment"
+      - "Reference standards and calibration logging"
+  - responsibility: "Safety aspects during integration and testing"
+    core_skills:
+      - "Personal safety practices"
+      - "Equipment handling discipline"
+
+course_scope_note: |
+  This course focuses on practical integration, cabling, testing, and system-level validation skills.
+  Deep circuit design or firmware debugging are intentionally excluded and covered in specialized design-oriented courses.
+
+metadata:
+  tags: ["Integration","System Validation","Testing","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"

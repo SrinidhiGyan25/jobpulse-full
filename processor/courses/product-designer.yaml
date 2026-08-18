@@ -1,0 +1,147 @@
+id: "product-designer"
+title: "Product Designer – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Mixed"
+roles_covered: ["Product Designer"]
+
+career_growth_path:
+  - level: 1
+    future_role: "Embedded Designer"
+    required_expertise:
+      - "Microcontroller/FPGA-based interface design"
+  - level: 2
+    future_role: "Subsystem Architect"
+    required_expertise:
+      - "Domain-specific analog/digital signal chain expertise"
+  - level: 3
+    future_role: "System Architect"
+    required_expertise:
+      - "Multidomain knowledge"
+      - "BOM and architecture management"
+  - level: 4
+    future_role: "Product Engineering Manager"
+    required_expertise:
+      - "End-to-end delivery"
+      - "Vendor coordination"
+      - "Compliance management"
+  - level: 5
+    future_role: "R&D Head"
+    required_expertise:
+      - "Multi-product ownership"
+      - "Innovation roadmaps"
+
+core_skills_mapped:
+  - responsibility: "Participating as team member in new embedded product development"
+    core_skills:
+      - "Embedded product lifecycle stages"
+      - "Specification development & review"
+  - responsibility: "Analyze application use-case and derive electronic function needs"
+    core_skills:
+      - "Requirement breakdown"
+      - "Signal classification"
+  - responsibility: "Design block-level signal paths"
+    core_skills:
+      - "Analog and digital signal conditioning blocks"
+  - responsibility: "Decide on microcontroller and interface requirements"
+    core_skills:
+      - "Microcontroller selection"
+      - "Peripheral interfacing"
+  - responsibility: "Interface with sensors and actuators"
+    core_skills:
+      - "Sensor signal processing"
+      - "Amplifier/filter selection"
+  - responsibility: "Design for ADC integration"
+    core_skills:
+      - "Sampling & quantization"
+      - "Full-scale mapping"
+  - responsibility: "Output analog signal generation with DAC"
+    core_skills:
+      - "Digital word → waveform synthesis"
+      - "Amplitude and timing constraints"
+  - responsibility: "Implement level shifting and translation"
+    core_skills:
+      - "Level translator IC selection"
+      - "Logic compatibility & interfacing"
+  - responsibility: "Define wired and wireless communication strategy"
+    core_skills:
+      - "UART/SPI/I2C"
+      - "BLE/Wi-Fi"
+      - "RF basics"
+  - responsibility: "Define block-to-block signal type mapping"
+    core_skills:
+      - "Single-ended vs differential"
+      - "Signal integrity considerations"
+  - responsibility: "Interface with antenna systems"
+    core_skills:
+      - "Antenna matching"
+      - "Connector standards"
+      - "PCB routing near antennas"
+  - responsibility: "Collaborate with firmware and PCB teams"
+    core_skills:
+      - "Architecture documents & interface specs"
+      - "Pin multiplexing plan"
+  - responsibility: "Perform functional testing at prototype stage"
+    core_skills:
+      - "Validation strategy"
+      - "Basic lab measurements"
+  - responsibility: "Analyze and interpret waveforms to validate circuit functionality and identify issues"
+    core_skills:
+      - "Oscilloscope usage for testing & troubleshooting"
+  - responsibility: "Generate and apply test signals to verify circuit response and performance"
+    core_skills:
+      - "Signal/function generator usage"
+  - responsibility: "Measure electrical parameters accurately to ensure circuit integrity and safety"
+    core_skills:
+      - "Digital multimeter usage"
+      - "Troubleshooting workflows"
+  - responsibility: "Operate specialized instruments like logic and power analyzers for system validation"
+    core_skills:
+      - "Logic analyzer"
+      - "Power analyzer"
+  - responsibility: "Support integration and testing teams"
+    core_skills:
+      - "Block-level debug guidance"
+      - "Signal tracing"
+  - responsibility: "Maintain version-controlled architecture documentation"
+    core_skills:
+      - "Structured writing"
+      - "BOM definition"
+      - "Architecture diagrams"
+      - "Version control hygiene"
+  - responsibility: "Design and validate GPIO configurations ensuring reliable signal control and interfacing"
+    core_skills:
+      - "GPIO hardware design"
+  - responsibility: "Configure and test advanced MCU peripherals for accurate data communication and timing"
+    core_skills:
+      - "Advanced peripherals (DMA, timers, HS comms)"
+  - responsibility: "Collaborate across hardware, firmware, and mechanical teams for integrated product design"
+    core_skills:
+      - "Cross-functional knowledge for product development"
+  - responsibility: "Coordinate enclosure design and ergonomics for functional and user-friendly products"
+    core_skills:
+      - "Packaging choices"
+      - "Ergonomic design"
+  - responsibility: "Communicate effectively and maintain clear documentation within team workflows"
+    core_skills:
+      - "Technical communication"
+      - "Documentation discipline"
+  - responsibility: "Ensure compliance with product qualification and testing standards during validation"
+    core_skills:
+      - "Product qualification standards (overview)"
+
+course_applicability:
+  - "Electric Vehicles (EV)"
+  - "Energy Systems"
+  - "Biomedical Instruments"
+  - "Defense and Aerospace"
+  - "Railway Electronics"
+  - "IoT and Smart Devices"
+  - "Consumer and Industrial Embedded Products"
+
+metadata:
+  tags: ["Product Design","Embedded Systems","Architecture","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"

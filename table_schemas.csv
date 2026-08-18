@@ -1,0 +1,110 @@
+table_name,ordinal_position,column_name,data_type,udt_name,character_maximum_length,numeric_precision,numeric_scale,is_nullable,column_default
+company,1,company_id,uuid,uuid,,,,NO,uuid_generate_v4()
+company,2,canonical_name,text,text,,,,NO,
+company,3,raw_names,jsonb,jsonb,,,,YES,'[]'::jsonb
+company,4,domain,text,text,,,,YES,
+company,5,web_url,text,text,,,,YES,
+company,6,metadata,jsonb,jsonb,,,,YES,'{}'::jsonb
+company,7,current_open_roles_count,integer,int4,,32,0,YES,0
+company,8,status,text,text,,,,YES,'active'::text
+company,9,first_seen_at,timestamp with time zone,timestamptz,,,,YES,now()
+company,10,last_seen_at,timestamp with time zone,timestamptz,,,,YES,now()
+company,11,created_at,timestamp with time zone,timestamptz,,,,YES,now()
+company,12,updated_at,timestamp with time zone,timestamptz,,,,YES,now()
+company,13,is_customer,boolean,bool,,,,YES,false
+company,14,dashboard_url,text,text,,,,YES,
+company,15,last_posted_at,timestamp with time zone,timestamptz,,,,YES,
+company,16,last_outreach_at,timestamp with time zone,timestamptz,,,,YES,
+company,17,domain_lower,text,text,,,,YES,
+ingest_run,1,run_id,uuid,uuid,,,,NO,uuid_generate_v4()
+ingest_run,2,run_date,date,date,,,,NO,CURRENT_DATE
+ingest_run,3,file_name,text,text,,,,YES,
+ingest_run,4,source,text,text,,,,YES,
+ingest_run,5,rows_parsed,integer,int4,,32,0,YES,
+ingest_run,6,rows_failed,integer,int4,,32,0,YES,
+ingest_run,7,notes,text,text,,,,YES,
+ingest_run,8,created_at,timestamp with time zone,timestamptz,,,,YES,now()
+job_role,1,job_id,uuid,uuid,,,,NO,uuid_generate_v4()
+job_role,2,company_id,uuid,uuid,,,,YES,
+job_role,3,source_job_url,text,text,,,,YES,
+job_role,4,source,text,text,,,,YES,
+job_role,5,title,text,text,,,,YES,
+job_role,6,perfect_jd,text,text,,,,YES,
+job_role,7,raw_description,text,text,,,,YES,
+job_role,8,posted_date,date,date,,,,YES,
+job_role,9,main_job,text,text,,,,YES,
+job_role,10,sub_job,text,text,,,,YES,
+job_role,11,location,text,text,,,,YES,
+job_role,12,lat,double precision,float8,,53,,YES,
+job_role,13,lon,double precision,float8,,53,,YES,
+job_role,14,is_current,boolean,bool,,,,YES,true
+job_role,15,last_seen_run,uuid,uuid,,,,YES,
+job_role,16,created_at,timestamp with time zone,timestamptz,,,,YES,now()
+job_role,17,updated_at,timestamp with time zone,timestamptz,,,,YES,now()
+job_role,18,source_job_url_norm,text,text,,,,YES,
+job_role,19,source_job_url_hash,text,text,,,,YES,
+job_role,20,experience_level,integer,int4,,32,0,YES,
+job_role,21,decision,text,text,,,,YES,
+job_role,22,confidence,double precision,float8,,53,,YES,
+job_role,23,policy_stage,text,text,,,,YES,
+job_role,24,none_reason,text,text,,,,YES,
+job_role,25,reason,text,text,,,,YES,
+job_role,26,job_fingerprint,text,text,,,,YES,
+jobs_today,1,job_id,uuid,uuid,,,,NO,
+jobs_today,2,company_id,uuid,uuid,,,,YES,
+jobs_today,3,title,text,text,,,,YES,
+jobs_today,4,source,text,text,,,,YES,
+jobs_today,5,source_job_url,text,text,,,,YES,
+jobs_today,6,source_job_url_norm,text,text,,,,YES,
+jobs_today,7,source_job_url_hash,text,text,,,,YES,
+jobs_today,8,perfect_jd,text,text,,,,YES,
+jobs_today,9,raw_description,text,text,,,,YES,
+jobs_today,10,posted_date,date,date,,,,YES,
+jobs_today,11,main_job,text,text,,,,YES,
+jobs_today,12,sub_job,text,text,,,,YES,
+jobs_today,13,location,text,text,,,,YES,
+jobs_today,14,lat,double precision,float8,,53,,YES,
+jobs_today,15,lon,double precision,float8,,53,,YES,
+jobs_today,16,last_seen_run,uuid,uuid,,,,YES,
+jobs_today,17,created_at,timestamp with time zone,timestamptz,,,,YES,
+jobs_today,18,updated_at,timestamp with time zone,timestamptz,,,,YES,
+jobs_today,19,company_name_raw,text,text,,,,YES,
+jobs_today,20,experience_level,integer,int4,,32,0,YES,
+jobs_today,21,decision,text,text,,,,YES,
+jobs_today,22,confidence,double precision,float8,,53,,YES,
+jobs_today,23,policy_stage,text,text,,,,YES,
+jobs_today,24,none_reason,text,text,,,,YES,
+jobs_today,25,reason,text,text,,,,YES,
+review_queue,1,review_id,uuid,uuid,,,,NO,uuid_generate_v4()
+review_queue,2,ingest_run_id,uuid,uuid,,,,YES,
+review_queue,3,staging_id,uuid,uuid,,,,YES,
+review_queue,4,candidate_company_ids,ARRAY,_uuid,,,,YES,
+review_queue,5,best_score,double precision,float8,,53,,YES,
+review_queue,6,status,text,text,,,,YES,'pending'::text
+review_queue,7,reviewer,text,text,,,,YES,
+review_queue,8,notes,text,text,,,,YES,
+review_queue,9,created_at,timestamp with time zone,timestamptz,,,,YES,now()
+review_queue,10,reviewed_at,timestamp with time zone,timestamptz,,,,YES,
+staging_jobs,1,staging_id,uuid,uuid,,,,NO,uuid_generate_v4()
+staging_jobs,2,ingest_run_id,uuid,uuid,,,,YES,
+staging_jobs,3,source,text,text,,,,YES,
+staging_jobs,4,source_job_url,text,text,,,,YES,
+staging_jobs,5,title,text,text,,,,YES,
+staging_jobs,6,company_name_raw,text,text,,,,YES,
+staging_jobs,7,location,text,text,,,,YES,
+staging_jobs,8,posted_date,date,date,,,,YES,
+staging_jobs,9,perfect_jd,text,text,,,,YES,
+staging_jobs,10,raw_description,text,text,,,,YES,
+staging_jobs,11,emails_found,text,text,,,,YES,
+staging_jobs,12,lat,double precision,float8,,53,,YES,
+staging_jobs,13,lon,double precision,float8,,53,,YES,
+staging_jobs,14,main_job,text,text,,,,YES,
+staging_jobs,15,sub_job,text,text,,,,YES,
+staging_jobs,16,raw_row,jsonb,jsonb,,,,YES,
+staging_jobs,17,created_at,timestamp with time zone,timestamptz,,,,YES,now()
+staging_jobs,18,experience_level,integer,int4,,32,0,YES,
+staging_jobs,19,decision,text,text,,,,YES,
+staging_jobs,20,confidence,double precision,float8,,53,,YES,
+staging_jobs,21,policy_stage,text,text,,,,YES,
+staging_jobs,22,none_reason,text,text,,,,YES,
+staging_jobs,23,reason,text,text,,,,YES,

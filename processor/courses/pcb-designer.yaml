@@ -1,0 +1,179 @@
+id: "pcb-designer"
+title: "PCB Designer – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Mixed"
+roles_covered: ["PCB Designer"]
+career_growth_path:
+  - level: 1
+    future_role: "PCB Design Trainee"
+    required_expertise:
+      - "Schematic interpretation"
+      - "EDA tools basics"
+      - "Footprint creation"
+  - level: 2
+    future_role: "PCB Layout Engineer"
+    required_expertise:
+      - "Multi-layer layout"
+      - "EMI/EMC compliance"
+      - "Routing and placement strategy"
+  - level: 3
+    future_role: "Senior PCB Designer"
+    required_expertise:
+      - "High-speed design"
+      - "Simulation and analysis"
+      - "DFM/DFT knowledge"
+  - level: 4
+    future_role: "Signal Integrity Engineer"
+    required_expertise:
+      - "Transmission line theory"
+      - "SI/PI simulation tools"
+  - level: 5
+    future_role: "Hardware Design Manager"
+    required_expertise:
+      - "Cross-functional leadership"
+      - "Project planning"
+      - "Release to fabrication"
+
+core_skills_mapped:
+  - responsibility: "Apply components in circuit designs"
+    core_skills:
+      - "Component types and specifications"
+      - "Active and passive component applications"
+  - responsibility: "Choose correct resistor type"
+    core_skills:
+      - "Resistor selection and tolerance analysis"
+      - "Power rating and placement guidelines"
+  - responsibility: "Identify resistor values correctly"
+    core_skills:
+      - "Value decoding and tolerance reading"
+      - "Identification and quick verification"
+  - responsibility: "Parameter knowledge, datasheet reading, unit conversion, application context"
+    core_skills:
+      - "Specification interpretation"
+      - "Datasheet reading"
+      - "Unit conversion in context"
+  - responsibility: "Identify parts and optimize cost"
+    core_skills:
+      - "Component sourcing"
+      - "Cost analysis and optimization"
+  - responsibility: "Select capacitors for circuits"
+    core_skills:
+      - "Voltage rating selection"
+      - "Frequency response and polarity checks"
+  - responsibility: "Use inductors for filtering"
+    core_skills:
+      - "Core material choice"
+      - "Current handling"
+      - "Placement rules"
+  - responsibility: "Design RLC networks effectively"
+    core_skills:
+      - "Frequency response"
+      - "Damping and impedance matching"
+  - responsibility: "Ensure proper impedance matching"
+    core_skills:
+      - "Signal integrity"
+      - "Controlled impedance routing"
+      - "Termination methods"
+  - responsibility: "Apply diodes for protection"
+    core_skills:
+      - "Protection design"
+      - "Forward/reverse bias understanding"
+  - responsibility: "Use Zeners for regulation"
+    core_skills:
+      - "Breakdown voltage selection"
+      - "Biasing and dissipation"
+  - responsibility: "Implement op-amp applications"
+    core_skills:
+      - "Gain and stability analysis"
+      - "Feedback usage"
+  - responsibility: "Design reliable amplifiers"
+    core_skills:
+      - "Noise reduction"
+      - "Biasing setup"
+  - responsibility: "Integrate active components"
+    core_skills:
+      - "Biasing methods"
+      - "Switching speed and reliability"
+  - responsibility: "Apply special PCB parts"
+    core_skills:
+      - "Special part handling"
+      - "Datasheet-based usage"
+  - responsibility: "Debug digital signal issues"
+    core_skills:
+      - "Signal analysis"
+      - "Error detection and debugging"
+  - responsibility: "Interface different logic levels"
+    core_skills:
+      - "Voltage shifting and logic compatibility"
+  - responsibility: "Validate circuits before PCB"
+    core_skills:
+      - "Simulation and test conditions"
+      - "Optimization before fabrication"
+  - responsibility: "Ensure manufacturable designs"
+    core_skills:
+      - "DFM knowledge"
+      - "Fabrication tolerance understanding"
+  - responsibility: "Generate fabrication outputs"
+    core_skills:
+      - "Gerber/drill file generation"
+      - "Assembly drawing preparation"
+  - responsibility: "Verify PCB reliability"
+    core_skills:
+      - "Inspection and fault detection"
+      - "Functional validation"
+  - responsibility: "Ensure safe component packing"
+    core_skills:
+      - "ESD safety"
+      - "Labeling and storage"
+  - responsibility: "Inspect assembled PCB quality"
+    core_skills:
+      - "Functional testing"
+      - "Defect identification"
+  - responsibility: "Interpret circuit functionality"
+    core_skills:
+      - "Block diagram comprehension"
+      - "Logical flow understanding"
+  - responsibility: "Reuse OEM design files"
+    core_skills:
+      - "Schematic study"
+      - "Layout review"
+  - responsibility: "Collaborate with team members"
+    core_skills:
+      - "Communication"
+      - "Documentation and problem-solving"
+  - responsibility: "Collaborate with fabrication and assembly vendors"
+    core_skills:
+      - "Fabrication process communication"
+      - "DFM guideline application"
+  - responsibility: "Work with cross-functional teams for integration"
+    core_skills:
+      - "BOM handling"
+      - "ECO implementation"
+  - responsibility: "Document design steps and maintain version control"
+    core_skills:
+      - "Version control tools (SVN/Git)"
+      - "Design documentation discipline"
+  - responsibility: "Ensure standards compliance (IPC, RoHS, etc.)"
+    core_skills:
+      - "IPC-2221/7351 awareness"
+      - "RoHS/REACH compliance"
+  - responsibility: "Prepare test boards and support bring-up"
+    core_skills:
+      - "Probe point design"
+      - "Boundary scan setup"
+  - responsibility: "Adhere to safety and ESD procedures"
+    core_skills:
+      - "ESD bench usage"
+      - "Personal safety protocols"
+  - responsibility: "Route high-speed, differential, and analog signals"
+    core_skills:
+      - "High-speed routing"
+      - "Signal integrity management"
+
+metadata:
+  tags: ["PCB Design", "Career Path", "Core Skills"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial skill and career mapping draft"

@@ -1,0 +1,97 @@
+id: "mechanical-designer"
+title: "Mechanical Design Engineer – Career Growth & Core Skill Framework"
+version: "1.0.0"
+locale: "en-IN"
+level: "Intermediate"
+roles_covered: ["Mechanical Designer"]
+
+career_growth_path:
+  - level: 1
+    future_role: "Mechanical Designer"
+    required_expertise:
+      - "CAD proficiency"
+      - "Material basics"
+      - "Interpreting module specifications"
+  - level: 2
+    future_role: "Design Validation Engineer"
+    required_expertise:
+      - "Thermal and structural analysis"
+      - "Simulation and functional design review"
+  - level: 3
+    future_role: "Mechanical Lead Designer"
+    required_expertise:
+      - "Multi-product management"
+      - "Compliance awareness"
+      - "Vendor interactions"
+  - level: 4
+    future_role: "Product Architect"
+    required_expertise:
+      - "Cross-functional integration"
+      - "Certification management"
+      - "Strategic design planning"
+  - level: 5
+    future_role: "R&D Head / Technical Manager"
+    required_expertise:
+      - "Full product-lifecycle ownership"
+      - "Innovation in platform development"
+
+core_skills_mapped:
+  - responsibility: "Understand enclosure classifications"
+    core_skills:
+      - "Enclosure types by material and application"
+      - "Cooling and mounting styles"
+  - responsibility: "Select material based on mechanical and thermal needs"
+    core_skills:
+      - "Metals, plastics, and additive-manufacturing options"
+      - "Thermal conductivity considerations"
+  - responsibility: "Design for environmental protection"
+    core_skills:
+      - "Gasket and sealing types"
+      - "IP65/IP67 compliance"
+  - responsibility: "Analyze thermal needs of electronic modules"
+    core_skills:
+      - "Interpret thermal specs of electronic subsystems"
+      - "Thermal path planning"
+  - responsibility: "Translate functionality into mechanical specifications"
+    core_skills:
+      - "Function-to-structure mapping"
+      - "Modular enclosure planning"
+  - responsibility: "Choose materials based on thermal properties"
+    core_skills:
+      - "Thermal conductivity and expansion coefficients"
+  - responsibility: "Plan for certifications and compliance"
+    core_skills:
+      - "IP65/IP67, shock, vibration, ingress-protection standards"
+  - responsibility: "Evaluate quality and COC of materials"
+    core_skills:
+      - "Material certification checks"
+      - "Supplier documentation review"
+  - responsibility: "Understand manufacturing equipment constraints"
+    core_skills:
+      - "CNC, laser-cutting, 3D- and metal-printing basics"
+  - responsibility: "Estimate cost and production timeline"
+    core_skills:
+      - "Manufacturing cost models"
+      - "Design-for-cost principles"
+  - responsibility: "Prepare mechanical design documentation"
+    core_skills:
+      - "Drawing index and CAD export management"
+      - "Thermal and stress-simulation reporting"
+  - responsibility: "Generate manufacturing documents"
+    core_skills:
+      - "Exploded views and assembly sequences"
+      - "Tolerance and GD&T details"
+  - responsibility: "Convert design file formats as per vendor needs"
+    core_skills:
+      - "DWG, IGES, STEP, STL conversions"
+  - responsibility: "Ensure eco-friendly and compliant design"
+    core_skills:
+      - "Material reusability"
+      - "RoHS compliance and recyclability assessment"
+
+metadata:
+  tags: ["Mechanical Design","Enclosure","Thermal","Compliance","GyanNidhi"]
+  owner: "GyanNidhi Innovations Pvt. Ltd."
+  changelog:
+    - date: "2025-11-01"
+      note: "Initial career and skills mapping draft"
